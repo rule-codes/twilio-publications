@@ -1,10 +1,10 @@
 # twilio-publications
 
-Use this package when you write a package for a Twilio API and need the shared Twilio namespace to put it in.
+The namespace of Twilio's APIs, for the packages that hold them
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
